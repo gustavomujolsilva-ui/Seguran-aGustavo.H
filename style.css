@@ -153,3 +153,43 @@ h2{
     gap: 20px;
     transition: background 0.2;
 }
+.alerta-golpe li:hover{
+    background:fff1f1;
+}
+.alerta-golpe.icone-alerta{
+    font-size: 2.5rem;
+    background: var(--branco);
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shink: 0;
+    box-shadow: 0 4px 8px rgba(211, 47, 47, 0.1);
+}
+footer{
+    display: block;
+    background: var(--primaria);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+/*Ajustes para Celurar*/
+@media (max-widht:600px){
+    body{
+        font-size: 20px;
+    }
+    .banner h1{
+        font-size: 1.8rem;
+        padding-top: 80px;
+    }
+    .botao-ajuda{
+        width: 100%;
+        padding: 15px;
+    }
+}
+/*Rolagem suave para o botão funcionar elegantemente*/
+html{
+    scroll-behavior: smooth;)
